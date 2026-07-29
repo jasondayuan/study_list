@@ -11,10 +11,13 @@
 1. MiniTorch https://minitorch.github.io/
 2. Hello-Agents https://datawhalechina.github.io/hello-agents/
 3. miniVLLM https://github.com/Wenyueh/MinivLLM
-4. Stanford CS336 https://cs336.stanford.edu/
-5. CMU 10-799 https://kellyyutonghe.github.io/10799S26/
-6. UCSD CSE234 https://haoailab.com/cse234-w25/
+4. Stanford CS336 Language Modeling from Scratch https://cs336.stanford.edu/
+5. CMU 10-799 Diffusion & Flow Matching https://kellyyutonghe.github.io/10799S26/
+6. UCSD CSE234 Data Systems for Machine Learning https://haoailab.com/cse234-w25/
 7. The Ultra-Scale Playbook https://huggingface.co/spaces/nanotron/ultrascale-playbook
+8. CMU 11-768 AI Agents https://www.cmu-agents.com/
+9. Minimal SWE-Agent https://github.com/swe-agent/mini-swe-agent
+10. SWE-Agent https://github.com/swe-agent/swe-agent
 
 # 视频
 
